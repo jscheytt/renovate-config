@@ -45,6 +45,18 @@
       "pinDigests": true
     },
     {
+      "description": "Delay Python updates until uv can install them: Renovate sees the Docker tag right after the CPython release, but `uv python install` (.python-version) only offers it once python-build-standalone and a uv release with its download metadata have followed",
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchDepNames": [
+        "python",
+        "docker.io/python",
+        "docker.io/library/python"
+      ],
+      "minimumReleaseAge": "5 days"
+    },
+    {
       "description": "Group indirect go modules",
       "matchManagers": [
         "gomod"
